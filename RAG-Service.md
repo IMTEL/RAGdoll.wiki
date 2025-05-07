@@ -2,6 +2,10 @@
 
 The `rag_service/` directory and its modules implement the Retrieval Augmented Generation functionality. RAG enhances the responses of LLMs by providing them with relevant information retrieved from a knowledge base. This is a key part of the overall [Chat Service Pipeline](https://github.com/vr4vet/chat-service/wiki/Pipeline).
 
+## Uploading documents
+
+For step by step instructions on how to upload documents to the RAG-Database please click [here](https://github.com/vr4vet/chat-service/wiki/RAG-Upload-Documents)
+
 ## Functionality
 
 *   **Document Ingestion/Indexing:** Processes and stores documents (e.g., text files, PDFs, database records) in a way that allows for efficient searching (e.g., vector embeddings). The [`context_upload.py`](src/pipeline.py) script is primarily responsible for this.
