@@ -1,6 +1,6 @@
 # Design Patterns Used in Chat-Service
 
-This page provides an overview of common software design patterns that are relevant to or utilized within the Chat-Service. For more detailed explanations and Python code examples, please refer to the [Design Patterns Guide in the main repository](../chat-service/docs/manuals/design_patterns.md).
+This page provides an overview of common software design patterns that are relevant to or utilized within the Chat-Service. For more detailed explanations and Python code examples, please refer to the [Design Patterns Guide in the main repository](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/design_patterns.md).
 
 ## Overview of Patterns
 
@@ -36,4 +36,4 @@ Understanding these patterns can help in comprehending the codebase structure an
 *   **Why it's used:** Decouples request initiation from execution, supports undo/redo, queuing, and logging.
 *   **Relevance:** Could be used for handling specific user actions, managing a queue of tasks for the LLM, or implementing undoable operations. The `src/command.py` file might relate to this pattern.
 
-For detailed examples and implementation, please see the [full Design Patterns Guide](../chat-service/docs/manuals/design_patterns.md).
+For detailed examples and implementation, please see the [full Design Patterns Guide](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/design_patterns.md).

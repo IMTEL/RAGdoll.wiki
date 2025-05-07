@@ -87,7 +87,7 @@ Endpoints defined in `src/routes/progress.py`. These are used for tracking task 
 
 ### Upload
 
-Endpoint defined in `src/routes/upload.py`. Used for uploading documents for context, likely for the [RAG Service](RAG-Service.md).
+Endpoint defined in `src/routes/upload.py`. Used for uploading documents for context, used for the [RAG Service](RAG-Service).
 
 *   **POST /upload/**
     *   Description: Receives a document file, processes it (e.g., for embedding), and stores it.
@@ -135,4 +135,4 @@ Endpoint defined in `src/routes/upload.py`. Used for uploading documents for con
         }
         ```
 
-*(Note: The `/transcribe` endpoint previously listed was a placeholder and has been removed as it was not found in the `src/routes/` files. Transcription might be handled via WebSockets ([Streaming_WS-py.md](Streaming_WS-py.md)) or another mechanism.)*
+

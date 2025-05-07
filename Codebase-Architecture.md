@@ -1,9 +1,9 @@
 # Codebase Architecture
 
-This page outlines the architecture of the `chat-service` codebase. For a higher-level overview of the system architecture, including key drivers and architectural decisions, please see the main [Architecture](Architecture.md) page. Visual diagrams can be found on the [Diagrams](Diagrams.md) page.
+This page outlines the architecture of the `chat-service` codebase. For a higher-level overview of the system architecture, including key drivers and architectural decisions, please see the main [Architecture](Architecture) page. Visual diagrams can be found on the [Diagrams](Diagrams) page.
 
 ## Overview
-*(Describe the overall architecture, major components, and how they interact. You can include diagrams if helpful.)*
+<!-- *(Describe the overall architecture, major components, and how they interact. You can include diagrams if helpful.)* -->
 
 ## Key Components
 *   **API Endpoints (`src/routes/`)**: Defines the public interface of the service.
@@ -14,4 +14,4 @@ This page outlines the architecture of the `chat-service` codebase. For a higher
 *   **Configuration (`src/config.py`)**: Manages service settings.
 *   **WebSocket Handling (`src/streaming_ws.py`)**: For real-time communication.
 
-*(Detail each component, its responsibilities, and its interactions.)*
+<!-- *(Detail each component, its responsibilities, and its interactions.)* -->

@@ -14,7 +14,7 @@ The Chat-Service adopts a **Microservice Architecture**. This approach was chose
 
 ## Key Architectural Drivers
 
-The architecture is shaped by several key drivers, including functional requirements, quality attributes, and business needs. For a comprehensive list, please refer to the [Architectural Drivers / Architectural Significant Requirements document](../chat-service/docs/architecture/requirements.md).
+The architecture is shaped by several key drivers, including functional requirements, quality attributes, and business needs. For a comprehensive list, please refer to the [Architectural Drivers / Architectural Significant Requirements document](https://github.com/vr4vet/chat-service/blob/main/docs/architecture/requirements.md).
 
 Some notable drivers include:
 *   **RAG (Retrieval-Augmented Generation):** The system must allow uploading, indexing, and retrieving information from documents to enhance chatbot responses.
@@ -23,11 +23,11 @@ Some notable drivers include:
 
 ## Diagrams
 
-For visual representations of the architecture, including component, deployment, and process views, please see the [Diagrams](Diagrams.md) page.
+For visual representations of the architecture, including component, deployment, and process views, please see the [Diagrams](Diagrams) page.
 
 ## Key Stakeholders and Concerns
 
-The design and development of the Chat-Service are influenced by various stakeholders, each with specific interests and concerns. Understanding these helps to clarify architectural decisions. For full details, see the [Stakeholders Document](../chat-service/docs/architecture/stakeholders.md).
+The design and development of the Chat-Service are influenced by various stakeholders, each with specific interests and concerns. Understanding these helps to clarify architectural decisions. For full details, see the [Stakeholders Document](https://github.com/vr4vet/chat-service/blob/main/docs/architecture/stakeholders.md).
 
 *   **Developers (IT2901 Group 11):**
     *   Concerns: Deployability, scalability, maintainability, modifiability, and technology choices.

@@ -17,7 +17,7 @@ We welcome contributions to the Chat-Service! Please follow these guidelines to 
 
 ## Git Conventions
 
-To ensure consistency and a clear history, please adhere to the following Git conventions. For a more detailed guide, refer to the [Git Conventions document in the main repository](../chat-service/docs/manuals/git_conventions.md).
+To ensure consistency and a clear history, please adhere to the following Git conventions. For a more detailed guide, refer to the [Git Conventions document in the main repository](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/git_conventions.md).
 
 ### Commit Messages
 
@@ -56,11 +56,11 @@ Use `!` after the type/scope for breaking changes (e.g., `feat(api)!: change aut
 *   **Keep branches short-lived** to facilitate frequent integration and reduce merge conflicts.
 *   Consider **Trunk Based Development** practices like frequent commits to `develop` and using feature flags for larger changes if appropriate for the project's pace.
 
-Refer to the [full Git Conventions document](../chat-service/docs/manuals/git_conventions.md) for more details on Git Flow and Trunk Based Development.
+Refer to the [full Git Conventions document](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/git_conventions.md) for more details on Git Flow and Trunk Based Development.
 
 ### Common Git Commands
 
-Here are some common Git commands that you might find useful. For a more comprehensive list, refer to the [Git Commands document in the main repository](../chat-service/docs/manuals/git_commands.md).
+Here are some common Git commands that you might find useful. For a more comprehensive list, refer to the [Git Commands document in the main repository](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/git_commands.md).
 
 *   `git clone <repository_link>`: Create a local copy of a remote repository.
 *   `git checkout -b <branch_type>/<branch-name>`: Create a new branch and switch to it.
@@ -73,7 +73,7 @@ Here are some common Git commands that you might find useful. For a more compreh
 *   `git branch -a`: List all local and remote branches.
 *   `git merge <branch-name>`: Merge the specified branch into your current branch.
 
-Refer to the [full Git Conventions document](../chat-service/docs/manuals/git_conventions.md) for more details on Git Flow and Trunk Based Development.
+Refer to the [full Git Conventions document](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/git_conventions.md) for more details on Git Flow and Trunk Based Development.
 
 ## Workflow
 
