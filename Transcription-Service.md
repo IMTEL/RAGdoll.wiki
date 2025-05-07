@@ -1,13 +1,13 @@
 # Transcription Service
 
-The `transcribe.py` module handles the conversion of audio input into text.
+The [`transcribe.py`](Transcribe-py.md) module handles the conversion of audio input into text.
 
 ## Functionality
 
 *   **Audio Processing:** May include pre-processing of audio data for optimal transcription.
 *   **Transcription Engine Integration:** Interfaces with a speech-to-text engine (e.g., Whisper, Google Speech-to-Text). This could be a local library or a cloud-based service.
 *   **Language Support:** Specifies or detects the language of the audio for accurate transcription.
-*   **Configuration:** Loads transcription-service-specific settings from `config.py`.
+*   **Configuration:** Loads transcription-service-specific settings from [`config.py`](Config-py.md).
 
 ## Usage
 

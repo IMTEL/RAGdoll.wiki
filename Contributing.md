@@ -15,6 +15,66 @@ We welcome contributions to the Chat-Service! Please follow these guidelines to 
 *   Write clear and concise comments.
 *   Ensure your code is well-tested.
 
+## Git Conventions
+
+To ensure consistency and a clear history, please adhere to the following Git conventions. For a more detailed guide, refer to the [Git Conventions document in the main repository](../chat-service/docs/manuals/git_conventions.md).
+
+### Commit Messages
+
+Commit messages should follow a conventional format:
+
+`<type>(<scope>): <subject>`
+
+*   **Types:** `feat` (new feature), `fix` (bug fix), `docs` (documentation), `style` (formatting, non-functional), `refactor`, `test`, `chore` (maintenance, build process), `perf` (performance), `ci`, `revert`.
+*   **Scope (optional):** The module or part of the codebase affected (e.g., `LLM`, `rag`, `api`).
+*   **Subject:** A concise description of the change. Start with a capital letter, do not end with a period.
+
+**Examples:**
+*   `feat(api): add new endpoint for user preferences`
+*   `fix(LLM): resolve issue with prompt tokenization`
+*   `docs(readme): update setup instructions`
+*   `chore(deps): upgrade FastAPI version`
+
+Use `!` after the type/scope for breaking changes (e.g., `feat(api)!: change authentication method`).
+
+### Branching Strategy
+
+*   **Branch Naming:** Create branches with the format `type/branch-name` (e.g., `feat/new-chat-ui`, `fix/login-bug`). Branch types are the same as commit types.
+*   **Main Branches:**
+    *   `main` (or `master`): Production-ready code.
+    *   `develop`: Latest development changes, integration branch for features.
+*   **Supporting Branches:**
+    *   **Feature branches:** Branch off `develop`, merge back into `develop`.
+        ```bash
+        git checkout develop
+        git pull
+        git checkout -b feat/your-feature-name
+        ```
+    *   **Release branches:** (e.g., `release/1.2.0`) Branch off `develop` to prepare for a release. Merged into `main` and `develop`.
+    *   **Hotfix branches:** (e.g., `hotfix/critical-bug`) Branch off `main` for urgent production fixes. Merged into `main` and `develop`.
+
+*   **Keep branches short-lived** to facilitate frequent integration and reduce merge conflicts.
+*   Consider **Trunk Based Development** practices like frequent commits to `develop` and using feature flags for larger changes if appropriate for the project's pace.
+
+Refer to the [full Git Conventions document](../chat-service/docs/manuals/git_conventions.md) for more details on Git Flow and Trunk Based Development.
+
+### Common Git Commands
+
+Here are some common Git commands that you might find useful. For a more comprehensive list, refer to the [Git Commands document in the main repository](../chat-service/docs/manuals/git_commands.md).
+
+*   `git clone <repository_link>`: Create a local copy of a remote repository.
+*   `git checkout -b <branch_type>/<branch-name>`: Create a new branch and switch to it.
+*   `git checkout <branch-name>`: Switch to an existing branch.
+*   `git add .`: Stage all changes in the current directory for the next commit.
+*   `git commit -m "<type>(<scope>): <your_message>"`: Commit your staged changes with a descriptive message.
+*   `git push`: Upload your local branch commits to the remote repository.
+*   `git pull`: Fetch changes from the remote repository and merge them into your current branch.
+*   `git status`: Show the working tree status (changes not staged, changes to be committed, etc.).
+*   `git branch -a`: List all local and remote branches.
+*   `git merge <branch-name>`: Merge the specified branch into your current branch.
+
+Refer to the [full Git Conventions document](../chat-service/docs/manuals/git_conventions.md) for more details on Git Flow and Trunk Based Development.
+
 ## Workflow
 
 1.  **Fork the repository.**

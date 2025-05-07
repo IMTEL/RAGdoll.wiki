@@ -20,6 +20,9 @@ Key test files:
 * `test_document_upload.py`
 * `test_endpoints.py`
 
+### Test Reporting
+While detailed test execution reports are typically managed as part of the continuous integration and testing workflow, the format for such reports, especially for functional and quality requirements, is outlined in the [Test Report Template](../chat-service/docs/architecture/requirements_report.md). This template guides the documentation of test specifics, including requirement IDs, tester, date, duration, evaluation, and other relevant metrics for quality attribute testing.
+
 ## Contribution Guidelines
 *   Create issues for new features or bugs.
 *   Follow the branching strategy (e.g., feature branches from `develop`).

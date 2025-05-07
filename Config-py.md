@@ -1,6 +1,6 @@
 # Configuration (config.py)
 
-The `src/config.py` file manages the configuration for the chat service.
+The `src/config.py` file manages the configuration for the chat service. Many other modules rely on this for their settings, e.g., [LLM Integration](LLM-Integration.md), [Transcription Service](Transcription-Service.md).
 
 ## Responsibilities
 *   Loads configuration settings from environment variables, .env files, or other sources.

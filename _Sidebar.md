@@ -1,6 +1,7 @@
 **About Chat-Service**
 * [Home](Home)
 * [Architecture](Architecture)
+* [Diagrams](Diagrams)
 * [Setup and Installation](Setup-and-Installation)
 * [API Reference](API-Reference)
 
@@ -12,3 +13,4 @@
 
 **Development**
 * [Contributing](Contributing)
+* [Design Patterns](Design-Patterns)

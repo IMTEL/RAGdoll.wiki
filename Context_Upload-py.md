@@ -1,6 +1,6 @@
 # Context Upload (context_upload.py)
 
-The `src/context_upload.py` file is responsible for handling the upload and management of contextual data.
+The `src/context_upload.py` file is responsible for handling the upload and management of contextual data, primarily for the [RAG Service](RAG-Service.md).
 
 ## Responsibilities
 *   Receiving context data (e.g., documents, user history).

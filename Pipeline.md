@@ -1,29 +1,26 @@
-# Processing Pipeline
+# Chat Service Pipeline
 
-The `pipeline.py` module likely defines and orchestrates the sequence of operations involved in processing a user's request from start to finish.
+This page describes the main pipeline for processing user queries in the chat service, including RAG (Retrieval-Augmented Generation).
 
-## Functionality
+## Pipeline Steps
 
-*   **Request Handling:** Takes an initial user request (which might be audio or text).
-*   **Step Orchestration:** Manages the flow through various components:
-    *   If audio, sends to `Transcription-Service.md`.
-    *   Takes transcribed text (or direct text input).
-    *   Potentially interacts with `RAG-Service.md` to retrieve context.
-    *   Sends the text and context to `LLM-Integration.md`.
-    *   Receives the LLM's response.
-*   **Response Formatting:** Prepares the final response to be sent back to the client.
-*   **Error Handling:** Manages errors that may occur at different stages of the pipeline.
+1. **Query Embedding:** Convert the user’s query (or a combination of query and context) into an embedding using the embeddings model.
+2. **Context Retrieval:** Perform a similarity search in the database to pull out relevant pieces of text (e.g., task guidance, environment details).
+3. **Prompt Generation:** Combine the user’s query, retrieved context, and additional information (like user actions or environmental variables) into a well-structured prompt.
+4. **LLM Generation:** Send the prompt to the LLM to generate a helpful, natural language response.
+5. **Return Answer:** Deliver the response back to the VR environment, where the NPC can relay the information to the user.
 
-## Example Flow
+## RAG Pipeline Implementation
 
-1.  User speaks to VR4VET NPC.
-2.  Audio is sent to Chat-Service.
-3.  `pipeline.py` directs audio to `transcribe.py`.
-4.  `transcribe.py` returns text.
-5.  `pipeline.py` sends text to `rag_service/` for context.
-6.  `rag_service/` returns relevant documents.
-7.  `pipeline.py` combines text and documents, sends to `LLM.py`.
-8.  `LLM.py` returns a generated response.
-9.  `pipeline.py` formats and returns the response.
+- **Query Processing & Embedding:** Clean and preprocess the user query, then generate an embedding vector.
+- **Similarity Search:** Use cosine similarity to compare the query embedding with stored document embeddings and retrieve the top N relevant documents.
+- **Prompt Generation:** Combine the base prompt, user query, retrieved context, and any additional VR data.
+- **LLM Response:** Pass the prompt to the LLM and post-process the response if needed.
 
-*(This page can be expanded with more specific details about the pipeline's implementation, different pipeline configurations if they exist, and how it integrates with `streaming_ws.py` for real-time interactions.)*
+For more details, see [chat_service_pipeline.md](../chat-service/docs/manuals/chat_service_pipeline.md).
+
+## Diagram
+
+![Pipeline Diagram](diagrams/pipeline.png)
+
+*Place an exported pipeline diagram image in the diagrams/ folder to display it here.*

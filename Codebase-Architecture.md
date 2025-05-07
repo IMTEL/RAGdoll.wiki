@@ -1,6 +1,6 @@
 # Codebase Architecture
 
-This page outlines the architecture of the `chat-service`.
+This page outlines the architecture of the `chat-service` codebase. For a higher-level overview of the system architecture, including key drivers and architectural decisions, please see the main [Architecture](Architecture.md) page. Visual diagrams can be found on the [Diagrams](Diagrams.md) page.
 
 ## Overview
 *(Describe the overall architecture, major components, and how they interact. You can include diagrams if helpful.)*
