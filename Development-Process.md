@@ -2,7 +2,7 @@
 
 This project follows the general development guidelines outlined in the VR4VET project.
 
-*   **Agile Workflow**: See [Agile Workflow in VR4VET](Lhttps://github.com/vr4vet/vr4vet/wiki/Agile-Workflow-in-VR4VET)
+*   **Agile Workflow**: See [Agile Workflow in VR4VET](https://github.com/vr4vet/vr4vet/wiki/Agile-Workflow-in-VR4VET)
 *   **Coding Conventions**: See [Coding Conventions](https://github.com/vr4vet/vr4vet/wiki/Coding-Conventions)
 *   **Naming Conventions**: See [Naming convention](https://github.com/vr4vet/vr4vet/wiki/Naming-convention)
 
