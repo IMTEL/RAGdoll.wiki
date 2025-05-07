@@ -17,7 +17,7 @@ This page describes the main pipeline for processing user queries in the chat se
 - **Prompt Generation:** Combine the base prompt, user query, retrieved context, and any additional VR data.
 - **LLM Response:** Pass the prompt to the LLM and post-process the response if needed.
 
-For more details, see [chat_service_pipeline.md](../chat-service/docs/manuals/chat_service_pipeline.md).
+For more details, see [chat_service_pipeline](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/chat_service_pipeline.md).
 
 ## Diagram
 

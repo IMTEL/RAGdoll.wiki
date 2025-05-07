@@ -1,6 +1,6 @@
 # Streaming WebSocket (streaming_ws.py)
 
-The `src/streaming_ws.py` file handles WebSocket connections for real-time, streaming communication, often used by the [Transcription Service](Transcription-Service.md) (see [`transcribe.py`](Transcribe-py.md)).
+The `src/streaming_ws.py` file handles WebSocket connections for real-time, streaming communication, often used by the [Transcription Service](Transcription-Service) (see [`transcribe.py`](Transcribe-py)).
 
 ## Responsibilities
 *   Establishing WebSocket connections.

@@ -45,7 +45,7 @@ The service can be built and run using Docker and Docker Compose.
 
 ## Managing Dependencies and `requirements.txt`
 
-To ensure a consistent development environment and accurately track project dependencies, it's crucial to manage the `requirements.txt` file correctly. For a detailed guide, refer to the [Updating requirements.txt document in the main repository](../chat-service/docs/manuals/update_requirements.md).
+To ensure a consistent development environment and accurately track project dependencies, it's crucial to manage the `requirements.txt` file correctly. For a detailed guide, refer to the [Updating requirements.txt document in the main repository](https://github.com/vr4vet/chat-service/blob/main/docs/manuals/update_requirements.md).
 
 Here’s a summary of the process:
 

@@ -11,7 +11,7 @@ The `LLM.py` module is responsible for handling all interactions with the config
 
 ## Usage
 
-Other parts of the service, particularly the main request processing [Pipeline](Pipeline.md) (detailed in `pipeline.py`) or API route handlers, will use this module to:
+Other parts of the service, particularly the main request processing [Pipeline](Pipeline) (detailed in `pipeline.py`) or API route handlers, will use this module to:
 1.  Take user input (and any RAG-retrieved context).
 2.  Format it into a prompt.
 3.  Send the prompt to the LLM.

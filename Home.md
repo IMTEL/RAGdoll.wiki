@@ -19,7 +19,7 @@ The Chat-Service provides the following core functionalities:
 <!--
 NEEDS ARCHITECTURE AND DIAGRAM LINKS
 
-For a deeper understanding of the system's design, please see the [Architecture](Architecture.md) page. Visual [Diagrams](Diagrams.md) illustrating its components and flows are also available. 
+For a deeper understanding of the system's design, please see the [Architecture](Architecture) page. Visual [Diagrams](Diagrams) illustrating its components and flows are also available. 
 -->
 
 Navigate through the sidebar to find more detailed information about specific components, setup, and API usage.
