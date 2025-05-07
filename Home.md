@@ -6,7 +6,7 @@ This wiki provides documentation for the Chat-Service, a backend service designe
 
 The Chat-Service provides the following core functionalities:
 
-*   **Transcription:** Converts spoken audio from users into text via [https://github.com/openai/whisper](Whisper).
+*   **Transcription:** Converts spoken audio from users into text via [Whisper](https://github.com/openai/whisper).
 *   **LLM Integration:** Processes user transcribed audio and context to generate intelligent responses (via external api).
 *   **RAG Service:** Enhances LLM responses by retrieving relevant information from a knowledge base.
 *   **API Endpoints:** Exposes these services for client applications to consume.
