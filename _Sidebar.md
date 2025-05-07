@@ -14,3 +14,20 @@
 **Development**
 * [Contributing](Contributing)
 * [Design Patterns](Design-Patterns)
+* [Development Process](Development-Process)
+
+**Codebase Details**
+* [Codebase Architecture](Codebase-Architecture)
+* [Routes](Routes)
+* [Command-py](Command-py)
+* [Config-py](Config-py)
+* [Context Upload-py](Context_Upload-py)
+* [LLM-py](LLM-py)
+* [Main-py](Main-py)
+* [Pipeline-py](Pipeline-py)
+* [Streaming WS-py](Streaming_WS-py)
+* [Transcribe-py](Transcribe-py)
+
+**Deployment and Operations**
+* [Deployment](Deployment)
+* [RAG Upload Documents](RAG-Upload-Documents)
