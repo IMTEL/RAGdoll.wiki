@@ -1,6 +1,6 @@
 # Setup and Installation
 
-This guide provides instructions for setting up and running the Chat-Service.
+This guide provides instructions for setting up and running Chat-Service.
 
 ## Prerequisites
 
