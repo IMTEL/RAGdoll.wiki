@@ -1,3 +1,4 @@
 Authors:\
 Peter Olai Johnsen\
-Tobias Fremming
+Tobias Fremming\
+Erik Le Blanc Pleym
