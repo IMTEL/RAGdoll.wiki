@@ -2,9 +2,9 @@
 
 This project follows the general development guidelines outlined in the VR4VET project.
 
-*   **Agile Workflow**: See [Agile Workflow in VR4VET](LINK_TO_VR4VET_WIKI/Agile-Workflow-in-VR4VET) <!-- TODO: User to replace LINK_TO_VR4VET_WIKI with actual path if possible, or copy content -->
-*   **Coding Conventions**: See [Coding Conventions](LINK_TO_VR4VET_WIKI/Coding-Conventions) <!-- TODO: User to replace LINK_TO_VR4VET_WIKI with actual path if possible, or copy content -->
-*   **Naming Conventions**: See [Naming convention](LINK_TO_VR4VET_WIKI/Naming-convention) <!-- TODO: User to replace LINK_TO_VR4VET_WIKI with actual path if possible, or copy content -->
+*   **Agile Workflow**: See [Agile Workflow in VR4VET](Lhttps://github.com/vr4vet/vr4vet/wiki/Agile-Workflow-in-VR4VET)
+*   **Coding Conventions**: See [Coding Conventions](https://github.com/vr4vet/vr4vet/wiki/Coding-Conventions)
+*   **Naming Conventions**: See [Naming convention](https://github.com/vr4vet/vr4vet/wiki/Naming-convention)
 
 ## Local Development
 *(Add details specific to setting up and running the chat-service locally, e.g., Python version, dependencies, virtual environments, running tests.)*
