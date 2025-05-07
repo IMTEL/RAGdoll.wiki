@@ -2,6 +2,11 @@
 
 This wiki provides documentation for the Chat-Service, a backend service designed to integrate Large Language Models (LLMs), transcription, and Retrieval Augmented Generation (RAG) capabilities, for use with VR4VET NPCs and other AI functionalities.
 
+
+See [Setup-and-Installation](https://github.com/vr4vet/chat-service/wiki/Setup-and-Installation) to get started!
+***
+
+
 ## Overview
 
 The Chat-Service provides the following core functionalities:
