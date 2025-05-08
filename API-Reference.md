@@ -2,10 +2,6 @@
 
 This section details the API endpoints provided by the Chat-Service. These are primarily defined in the `src/routes/` directory.
 
-## Authentication
-
-*(Describe any authentication mechanisms if applicable. Currently, none are explicitly defined in the route files reviewed.)*
-
 ## Endpoints
 
 ### Debug Logs
