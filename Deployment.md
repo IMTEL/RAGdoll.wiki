@@ -8,13 +8,13 @@ The service is containerized using Docker.
 *   **docker-compose.yml**: Can be used to orchestrate the service and its dependencies (if any).
 
 ### Building the Image
-\`\`\`bash
+```bash
 docker build -t chat-service .
-\`\`\`
+```
 
 ### Running with Docker Compose
-\`\`\`bash
+```bash
 docker-compose up -d
-\`\`\`
+```
 
 *(Add more details on environment variables, volume mounts, and specific deployment procedures.)*
