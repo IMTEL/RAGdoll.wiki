@@ -1,6 +1,37 @@
 # Chat Service Pipeline
 
-This page describes the main pipeline for processing user queries in the chat service, including RAG (Retrieval-Augmented Generation).
+The chat service pipeline (`src/pipeline.py`) orchestrates the end-to-end flow of processing user queries in RAGdoll, combining conversation context, document retrieval, and LLM generation to produce contextually-aware responses.
+
+## Architecture Overview
+
+```
+┌─ User Query ─┐
+│              ↓
+│     1. Generate Retrieval Query
+│              │
+│              ↓
+│     2. Embed Query (OpenAI/Gemini)
+│              │
+│              ↓
+│     3. Retrieve Relevant Contexts
+│         (FAISS + BM25 Hybrid Search)
+│              │
+│              ↓
+│     4. Assemble Full Prompt
+│         (Agent Prompt + History + Contexts)
+│              │
+│              ↓
+│     5. Send to LLM (OpenAI/Gemini/Idun)
+│              │
+│              ↓
+│     6. Parse Response + Function Calls
+│              │
+│              ↓
+│   ✓ Return to Client
+└──────────────┘
+```
+
+---
 
 ## Pipeline Steps
 
