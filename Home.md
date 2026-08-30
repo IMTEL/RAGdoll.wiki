@@ -93,36 +93,36 @@ See RAGdollChat README for setup instructions. Chat interface communicates with 
 │                    RAGdoll System Architecture              │
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
-│  RAGdollChat (3001)         RAGdollConfig (3000)           │
+│  RAGdollChat (3001)         RAGdollConfig (3000)            │
 │  User Chat Interface        Admin Configuration UI          │
 │  └──────────────────────────┬──────────────────────┘        │
 │                             │ Access Keys / JWT             │
 │                             ▼                               │
-│                  RAGdoll Backend (8000)                    │
-│                 FastAPI + MongoDB + FAISS                  │
-│  ┌──────────────────────────────────────────────────┐      │
-│  │ Routers:                                         │      │
-│  │ • /api/chat/* (ask, transcribe, askTranscribe)  │      │
-│  │ • /api/agents/* (CRUD operations)               │      │
-│  │ • /api/upload/* (document ingestion)            │      │
-│  │ • /api/auth/* (JWT token lifecycle)             │      │
-│  │ • /api-keys/* (access key management)           │      │
-│  └──────────────────────────────────────────────────┘      │
-│  ┌──────────────────────────────────────────────────┐      │
-│  │ Core Pipeline:                                   │      │
-│  │ 1. Query Rewriting (LLM generates search query)  │      │
-│  │ 2. Embedding (OpenAI / Google Gemini)           │      │
-│  │ 3. Hybrid Search (FAISS + MongoDB BM25)         │      │
-│  │ 4. Prompt Assembly (context + history + query)  │      │
-│  │ 5. LLM Generation (OpenAI / Gemini / Idun)      │      │
-│  │ 6. Function Call Parsing (optional)             │      │
-│  └──────────────────────────────────────────────────┘      │
-│  ┌──────────────────────────────────────────────────┐      │
-│  │ Data Layer:                                      │      │
-│  │ • MongoDB: agents, users, documents, contexts   │      │
-│  │ • FAISS: per-agent vector indices (local)       │      │
-│  │ • Keycloak: Optional SSO (RAGdollConfig)        │      │
-│  └──────────────────────────────────────────────────┘      │
+│                  RAGdoll Backend (8000)                     │
+│                 FastAPI + MongoDB + FAISS                   │
+│  ┌──────────────────────────────────────────────────┐       │
+│  │ Routers:                                         │       │
+│  │ • /api/chat/* (ask, transcribe, askTranscribe)   │       │
+│  │ • /api/agents/* (CRUD operations)                │       │
+│  │ • /api/upload/* (document ingestion)             │       │
+│  │ • /api/auth/* (JWT token lifecycle)              │       │
+│  │ • /api-keys/* (access key management)            │       │
+│  └──────────────────────────────────────────────────┘       │
+│  ┌──────────────────────────────────────────────────┐       │
+│  │ Core Pipeline:                                   │       │
+│  │ 1. Query Rewriting (LLM generates search query)  │       │
+│  │ 2. Embedding (OpenAI / Google Gemini)            │       │
+│  │ 3. Hybrid Search (FAISS + MongoDB BM25)          │       │
+│  │ 4. Prompt Assembly (context + history + query)   │       │
+│  │ 5. LLM Generation (OpenAI / Gemini / Idun)       │       │
+│  │ 6. Function Call Parsing (optional)              │       │
+│  └──────────────────────────────────────────────────┘       │
+│  ┌──────────────────────────────────────────────────┐       │
+│  │ Data Layer:                                      │       │
+│  │ • MongoDB: agents, users, documents, contexts    │       │
+│  │ • FAISS: per-agent vector indices (local)        │       │
+│  │ • Keycloak: Optional SSO (RAGdollConfig)         │       │
+│  └──────────────────────────────────────────────────┘       │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
